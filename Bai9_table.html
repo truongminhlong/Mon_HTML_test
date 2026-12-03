@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 9 Table tạo bảng</title>
+    <style>
+        table,td,th
+        {
+            table-layout: auto;
+            border: solid green;
+            border-collapse: collapse;
+        }
+
+        th,td
+        {
+            width: 100px;
+            text-align: center;
+        }
+
+        .total
+        {
+            font-weight: bold;
+
+        }
+
+        .thank
+        {
+            font-style: italic;
+            color: red;
+        }
+
+        td:nth-child(5)
+        {
+            font-weight: bold;
+        }
+
+    </style>
+
+</head>
+<body>
+
+
+
+
+    <table>
+        <tr>
+            <th>ID</th>                 <!-- tr là dòng  -->
+            <th>Name</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th>Subtotal</th>
+        </tr>
+        <tr>
+            <td>P01</td>
+            <td>Iphone 18</td>
+            <td>2000</td>
+            <td>2</td>
+            <td>2000</td>
+        </tr>
+        <tr>
+            <td>P01</td>
+            <td>Iphone 17</td>
+            <td> 1000</td>
+            <td>2</td>
+            <td>2000</td>
+        </tr>
+        <tr>
+            <td colspan="4" class="total">Total</td>
+            <!-- <td></td>
+            <td></td>
+            <td></td> -->
+            <td rowspan="2" class="total"> 4000</td> <!-- đang nằm ở vị trí thứ 2 nên đặt class -->
+        </tr>
+        <tr>
+            <td colspan="4" class="thank">Thank you!!</td>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+        </tr>
+        <caption>Detail Information</caption>
+    </table>
+</body>
+</html>
